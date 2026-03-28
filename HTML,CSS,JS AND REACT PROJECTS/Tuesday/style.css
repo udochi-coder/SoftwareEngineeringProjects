@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+    background-color: palevioletred;
+    
+}
+nav ul a{
+    text-decoration: none;
+    color: white;
+}
+nav ul a:hover{
+    color: red;
+}
+nav ul{
+    list-style: none;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    
+   
+}
+
+nav h1{
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+
+}
+nav ul{
+    display: flex;
+    gap: 80px;
+}
+
+.productsContainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.TitlePrice{
+    display: flex;
+    justify-content: space-between;
+    width: 200px;
+    color: white;
+
+}
+
